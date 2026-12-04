@@ -1,3 +1,33 @@
-*{
-    color: red;
+.baseLayout{
+    display: inline-grid;
+    grid-template: 200px 200px 200px 200px 200px /
+    500px 500px 500px 500px;
+}
+
+.sidePanel{
+    background-color: rgb(0, 153, 255);
+    grid-row: 1 / 6;
+}
+
+.headerPanel{
+    background-color: rgb(240, 240, 240);
+    grid-column: 2 / 5;
+}
+
+.mainPanel{
+    background-color: rgb(186, 200, 209);
+    grid-area: 2/2/6/6;
+
+    grid-template: 300px 300px 300px /
+    300px 300px 300px;
+}
+
+.cards{
+    grid-template: 100px 100px /
+    100px 100px 100px;
+}
+
+.card{
+    display: inline-grid;
+    background-color: white;
 }
